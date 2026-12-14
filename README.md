@@ -29,5 +29,5 @@ Software Engineering · Web Development · Artificial Intelligence · Technology
 - Website: [gray-t.github.io](https://gray-t.github.io)
 
 ## CV
-- [CV (English)](Grateful_Chikanda_CV_EN.pdf)
-- [简历 (中文)](Grateful_Chikanda_CV_ZH.pdf)
+- [CV (English)](Grateful_Chikanda_CV_EN%281%29.pdf)
+- [简历 (中文)](Grateful_Chikanda_CV_ZH%281%29.pdf)
